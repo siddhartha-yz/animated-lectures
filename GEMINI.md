@@ -21,7 +21,7 @@
   - 可变篇幅与可变分幕：支持 `short (10–16m)`、`engineering (16–20m)`、`derivation (22–26m)`、`standard (25–38m)`、`master (40–48m)`、`extended (48–65m)` 或 `brief.json` 自定义 `"duration_minutes": [min, max]`；支持任意 `acts` × `scenes_per_act` 或显式 `act_scene_counts`。
   - **Local-Only Render Policy（严禁 GCS 上传）**：所有无硬字幕终版母片（`local/renders/<slug>/<slug>-40m-full-bgm.mp4`）与外挂字幕 sidecars（`.zh.srt`/`.en.srt`/`.zh.vtt`/`.zh.ass`）**一律仅保留于本地 `local/renders/<slug>/`**，**严禁上传至任何 Google Cloud Storage (`gs://`) 存储桶**；仅在用户明确要求时才可按需执行 `pipeline/drive_folder.py` 上传至 Google Drive。
 - **零冲突保护与定版封存铁律**：
-  - 已合入 `main` 的 Stanford CS336 `lectures/l01..l17/`、`intake/l01..l17/`、历史封存 `editions/`、`film/`、`lectures/l15-upper/`，以及一切进行中的其他 OPEN PR 严禁越界误改或未经用户确认自动合并。
+  - 已合入 `main` 的 Stanford CS336 `lectures/l01..l17/`、`intake/l01..l17/`、历史封存 `archive/cs336-l12/editions/`、`archive/cs336-l12/film/`、`lectures/l15-upper/`，以及一切进行中的其他 OPEN PR 严禁越界误改或未经用户确认自动合并。
 
 ---
 

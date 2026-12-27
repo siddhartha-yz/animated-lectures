@@ -31,9 +31,9 @@
 - `@reviewer` 验收每一幕与全片 PR 时，**必须真实抽取关键帧 PNG 逐镜像素核查 + 抽取接缝/提问窗音频实耳听审**（验证无撞字/溢框、箭尖净空 `>= 18px`、`#345` 零汉字拼数、3.0s 思考窗无半句截断 `#449`、`-16.8 LUFS` 克制混音），在 Board 附上实拍 `Screenshot:` 路径与 `ffprobe` 音画 0 漂移证据。
 
 ## 红线 3 · 角色边界、Worktree 隔离、Drive 分课归档与 CS336 OPEN PR 保护
-- **`@infra`**：唯一可改 `pipeline/`、`.github/`、`tools/`、`docs/`、`.agents/`、`AGENTS.md`、`GEMINI.md`，使用独立 worktree `local/worktrees/infra__<topic>`。
-- **`@prod`**：专职 `intake/<slug>/`、`lectures/<slug>/` 生产、单路渲染与 Google Drive 上传（统一用 `pipeline/drive_folder.py <slug> --upload ...` 交付带配乐终版 `*-full-bgm.mp4` 至 `<COURSE>-Renders`，其中 `cs336` 固定指向 `CS336-Renders` `17UN4mgMmmyzFvIYs8JWVDMlMGSO3P-Uj`）；用独立 worktree `local/worktrees/feat__<slug>-*`；严禁碰 `pipeline/` 与 `PIPELINE_STATE.md`。
-- **`@reviewer`**：只读审片与跑门禁，验收合并分幕/底座 PR，并在 `local/worktrees/chore__pipeline-state` 维护 `PIPELINE_STATE.md`。
+- **`@infra`**：唯一可改 `pipeline/`、`.github/`、`archive/cs336-l12/tools/`、`docs/`、`.agents/`、`AGENTS.md`、`GEMINI.md`，使用独立 worktree `local/worktrees/infra__<topic>`。
+- **`@prod`**：专职 `intake/<slug>/`、`lectures/<slug>/` 生产、单路渲染与 Google Drive 上传（统一用 `pipeline/drive_folder.py <slug> --upload ...` 交付带配乐终版 `*-full-bgm.mp4` 至 `<COURSE>-Renders`，其中 `cs336` 固定指向 `CS336-Renders` `17UN4mgMmmyzFvIYs8JWVDMlMGSO3P-Uj`）；用独立 worktree `local/worktrees/feat__<slug>-*`；严禁碰 `pipeline/` 与 `docs/PIPELINE_STATE.md`。
+- **`@reviewer`**：只读审片与跑门禁，验收合并分幕/底座 PR，并在 `local/worktrees/chore__pipeline-state` 维护 `docs/PIPELINE_STATE.md`。
 - **绝对禁止自动合并任何整集终版 PR（含 CS336 14 个保护 PR）**：
   - CS336 既有终版 PR **`#80 (L04)`, `#100 (L05)`, `#106 (L06)`, `#139 (L07)`, `#140 (L08)`, `#141 (L09)`, `#142 (L10)`, `#143 (L11)`, `#144 (L12)`, `#185 (L13)`, `#186 (L14)`, `#187 (L15)`, `#188 (L17)`, `#189 (L16)`**（及 `#182`）与未来任何新课终版 PR（`feat/<slug>-40m-scaffold` → `main`）必须 **100% 保持 OPEN** 并标 `stage:approved`，等待用户人工审看后合并。
 
@@ -45,5 +45,5 @@
 
 ## 红线 5 · 新会话冷启动握手协议（防偏移第一道闸）
 开启任何新 Swarm 会话时，Coordinator 在调用 `swarm add` 之前必须先：
-1. 读取 `PIPELINE_STATE.md` 及（如存在）`local/handoff/winning-brief-templates.md`、`local/handoff/local-user-decisions-archive.md`；
+1. 读取 `docs/PIPELINE_STATE.md` 及（如存在）`local/handoff/winning-brief-templates.md`、`local/handoff/local-user-decisions-archive.md`；
 2. 向用户简明复述：① 本轮课程 `<slug>` 目标与分支/PR 断点；② 各角色边界与红线；③ 第一步精确命令——**待用户确认无偏移后再建组开干**。

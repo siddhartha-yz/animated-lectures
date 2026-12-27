@@ -125,5 +125,5 @@ python3 pipeline/subtitles.py build <slug> \
 
 ## 3. 历史工程与归档脚本说明
 
-- `lectures/l01..l17/`（Stanford CS336 全 17 讲已定版合入 `main`）、`editions/`、`film/`、`lectures/l15-upper/` 保持只读封存。
+- `lectures/l01..l17/`（Stanford CS336 全 17 讲已定版合入 `main`）、`archive/cs336-l12/editions/`、`archive/cs336-l12/film/`、`lectures/l15-upper/` 保持只读封存。
 - `pipeline/dispatch_codex.py`、`pipeline/orchestrate_40m.py`、`docs/codex-cloud-setup.md`、`VISUAL_CONSTITUTION_v2.md` 与 `VISUAL_CONSTITUTION_v3.md` 仅作历史归档与单测兼容保留，所有新课程一律采用 True 3B1B v4 流水线与 `VISUAL_CONSTITUTION_v4.md`。

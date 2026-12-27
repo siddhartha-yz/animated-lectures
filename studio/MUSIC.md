@@ -27,4 +27,4 @@ https://open.spotify.com/artist/2SRhEEt2tlDQWxzwfUo9Dl
 | 邮件列出，本地专辑未收录 | Memoir、Obsession、Banquet、Prison、The Night Before |
 | 专辑有，邮件未列出，排除 | One, Two, Zeta、Basis、Basis Vector、Nudges、The 3Blue1Brown Experience |
 
-[混音和双音轨验收](READING.md#让配乐跟着人声) · [早期版本的独立素材记录](../docs/credits.md)
+[混音和双音轨验收](READING.md#让配乐跟着人声) · [早期版本的独立素材记录](../archive/cs336-l12/docs/credits.md)

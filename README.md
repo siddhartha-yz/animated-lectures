@@ -30,7 +30,7 @@ The number after `L09` is the time in seconds. [Render a moving clip or find a s
 | Course | What's here |
 | --- | --- |
 | [MIT 6.041 · Probabilistic Systems Analysis and Applied Probability](mit6041/README.en.md) | Animation source for all 25 lectures and the trailer. The videos keep the original classroom audio, down to the sound of chalk. |
-| [Stanford CS336 · Language Modeling from Scratch](lectures/) | Archived projects [L01](lectures/l01/)–[L17](lectures/l17/), with [source notes](intake/) and [reviews](reviews/). |
+| [Stanford CS336 · Language Modeling from Scratch](lectures/README.md) | All 17 projects, source notes and reviews. The [earlier L12 film](archive/cs336-l12/) is a separate edit. |
 | Stanford CS229 · Machine Learning | Earlier versions of [Lecture 1](lectures/cs229-l01/) and [Lecture 2](lectures/cs229-l02/). |
 
 For the drawing engine and production notes, see [Studio](studio/) and the [repository guide](docs/).

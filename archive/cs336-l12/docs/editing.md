@@ -1,22 +1,35 @@
 # v0.1.0：从早期检查点接着剪
 
-当前中文全片的 33 镜、60 fps 工程在[这里](../editions/zh-v3/README.md)。以下命令用于此前的中英文剪辑。
+v3 中文全片的 33 镜、60 fps 工程在[这里](../editions/zh-v3/README.md)。以下命令用于此前的中英文剪辑。
 
 三个精剪版本各有自己的 `timeline.json`：`film/beats_zh` 是中文 A–F，`film/beats_final` 是英文 A–F，`film/beat2` 是英文 G–K。时间轴里的 `start`、`end` 是整段的帧号，`duration` 单位是秒；`--still` 的时间从当前镜头起算。中文比英文开头长 4.6 秒，两个时间轴不要互换。
 
 ## 先看改动，再出片
 
-以中文开头为例，A/B、C/D、E/F 的画面分别在 `opening.py`、`middle.py`、`tail.py`。下面的命令都从仓库根目录运行：
+以中文开头为例，A/B、C/D、E/F 的画面分别在 `opening.py`、`middle.py`、`tail.py`。从仓库根目录进入旧工程，后面的相对路径都以它为准：
+
+```bash
+cd archive/cs336-l12
+```
+
+先确认系统 Python 可以加载 Cairo 和 PangoCairo。若报缺少 `gi._gi_cairo`，可安装与系统 Python 匹配的 PyGObject Cairo 支持。本机 Linux x86-64、CPython 3.14 也可以复用 v6.2 自带的桥接模块（仅首次需要）：
+
+```bash
+mkdir -p film/vendor
+ln -s ../../editions/zh-v6.2/film/vendor/pango-cairo-gi film/vendor/pango-cairo-gi
+```
+
+先画一帧，再渲染一镜：
 
 ```bash
 /usr/bin/python3 film/beats_zh/film.py --still c 16 build/budget.png --width 960
 /usr/bin/python3 film/beats_zh/film.py --pick c --width 960 --dest preview-shots
 ```
 
-上述操作只生成画面，不需要 GPU。首次合成有声版时，先从 [v0.1.0 的素材](https://github.com/siddhartha-yz/cs336-lecture12-evaluation/releases/tag/v0.1.0) 下载 `beats-edit-audio.zip`。这是剪辑用的无损 FLAC，包含三段成片混音、旁白干声，以及中文 A–F 和英文 G–K 的入选整段录音。可用浏览器下载，也可运行：
+上述操作只生成画面，不需要 GPU。首次合成有声版时，先从 [v0.1.0 的素材](https://github.com/siddhartha-yz/animated-lectures/releases/tag/v0.1.0) 下载 `beats-edit-audio.zip`。这是剪辑用的无损 FLAC，包含三段成片混音、旁白干声，以及中文 A–F 和英文 G–K 的入选整段录音。可用浏览器下载，也可运行：
 
 ```bash
-gh release download v0.1.0 --repo siddhartha-yz/cs336-lecture12-evaluation \
+gh release download v0.1.0 --repo siddhartha-yz/animated-lectures \
   --pattern beats-edit-audio.zip --dir downloads
 python3 tools/restore_audio.py beats downloads/beats-edit-audio.zip
 
