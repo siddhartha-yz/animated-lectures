@@ -5,7 +5,7 @@
 
 **v6.2 终版 · 31:45.5 · 1080p / 60 fps · 9 章。** 公开版带中文字幕，无音轨。
 
-[下载无声字幕全片](https://github.com/siddhartha-yz/cs336-lecture-animation/releases/download/v6.2.0/cs336-l12-zh-picture-only.mp4) · [下载含 35 个无声镜头的复剪工程](https://github.com/siddhartha-yz/cs336-lecture-animation/releases/download/v6.2.0/cs336-l12-zh-editing-kit.zip) · [查看 v6.2 发布页](https://github.com/siddhartha-yz/cs336-lecture-animation/releases/tag/v6.2.0)
+[下载无声字幕全片](https://github.com/siddhartha-yz/animated-lectures/releases/download/v6.2.0/cs336-l12-zh-picture-only.mp4) · [下载含 35 个无声镜头的复剪工程](https://github.com/siddhartha-yz/animated-lectures/releases/download/v6.2.0/cs336-l12-zh-editing-kit.zip) · [查看 v6.2 发布页](https://github.com/siddhartha-yz/animated-lectures/releases/tag/v6.2.0)
 
 ![两个不同的模型盒子，在金色标尺上都投下 82 分的影子](editions/zh-v6.2/film/film_zh_v6/assets/poster.jpg)
 
@@ -24,7 +24,7 @@ cd editions/zh-v6.2
 
 ## 上一次全片存档 · v3.1.0
 
-21 分 28 秒，33 镜。[无声全片与分镜包](https://github.com/siddhartha-yz/cs336-lecture-animation/releases/tag/v3.1.0) · [当时的工程与说明](editions/zh-v3)
+21 分 28 秒，33 镜。[无声全片与分镜包](https://github.com/siddhartha-yz/animated-lectures/releases/tag/v3.1.0) · [当时的工程与说明](editions/zh-v3)
 
 ## 早期版本 · v0.1.0
 
@@ -35,4 +35,4 @@ cd editions/zh-v6.2
 | **Beat 2 英文版** · 4:15 | 从上一段的八个词元接入困惑度，比较 PPL / BPB、答案正确性与 Paloma 分域得分。单段与 0–2 合辑均有中文字幕。 | [英文稿](film/beat2/en.txt) · [逐词元数据](film/beat2/verified-data.json) · [分镜与来源](film/beat2/sources.md) |
 | **全讲早期版** · 中、英各 20:00 | 四幕完整内容和剪辑底稿。后续精剪是独立版本；两部 20 分钟成片仍保留各自当时的开头。 | [中文四幕](film) · [英文四幕](film/v2) · [英文全片逐字稿](film/v2/narration-en.txt) |
 
-[早期成片与剪辑素材](https://github.com/siddhartha-yz/cs336-lecture-animation/releases/tag/v0.1.0) · [早期工程还原说明](docs/editing.md)
+[早期成片与剪辑素材](https://github.com/siddhartha-yz/animated-lectures/releases/tag/v0.1.0) · [早期工程还原说明](docs/editing.md)
