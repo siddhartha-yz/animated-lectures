@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
-  - name: 制作流程 v2（Gemini × Codex 协作规范）
-    url: https://github.com/siddhartha-yz/cs336-lecture-animation/blob/main/docs/production-flow.md
+  - name: 课程制作流程与自检
+    url: https://github.com/siddhartha-yz/animated-lectures/blob/main/docs/production-flow.md
     about: 查看完整状态机、目录边界与本地自检命令

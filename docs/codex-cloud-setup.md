@@ -17,7 +17,7 @@
 
 ## 当前实测状态（2026-12-02 更新 · 必读）
 
-1. **新版 Codex Cloud（CaaS）环境已建好并发布**：在 **<https://chatgpt.com/settings/codex-cloud>** 已创建并发布 `cs336-lecture-animation` 云环境（绑定 `siddhartha-yz/cs336-lecture-animation` `main` 分支，新版 CaaS Config ID：`asenvcfg_2aa7ec9ec07c81919e311db243249f4a`）。
+1. **新版 Codex Cloud（CaaS）环境已建好并发布**：在 **<https://chatgpt.com/settings/codex-cloud>** 已创建并发布 `cs336-lecture-animation` 云环境（绑定的仓库现名为 `siddhartha-yz/animated-lectures`，分支为 `main`，新版 CaaS Config ID：`asenvcfg_2aa7ec9ec07c81919e311db243249f4a`）。
 2. **旧版 URL 已下线**：旧的 `/codex/settings/environments` 与 `/codex/cloud/settings/environments` 已被 OpenAI 重定向下线，不再签发旧版 `env_xxxxxxxx`。
 3. **上游 CLI 已知缺陷（`openai/codex` #50182 / #56995）**：当前本机 `codex-cli 0.172.0` 的 `codex cloud exec/list --env` 及 GitHub `@codex` 仍请求旧版 `wham` 接口，无法识别新版 CaaS 环境（会报 `no cloud environments are available for this workspace` 或 HTTP 500）。
 4. **当前 `.env` 约定**：在官方 `codex-cli` 修复对新版 CaaS 环境的支持前，**仓库根目录 `.env` 故意不写 `CODEX_CLOUD_ENV`**，避免触发 CLI 自动云端路由报错。
@@ -40,7 +40,7 @@
 
 ## 第 1 步：维护新版 Codex Cloud 环境（Web 端）
 
-1. 打开 **<https://chatgpt.com/settings/codex-cloud>**，编辑 `cs336-lecture-animation` 云环境（绑定 `siddhartha-yz/cs336-lecture-animation`、`main` 分支）。
+1. 打开 **<https://chatgpt.com/settings/codex-cloud>**，编辑 `cs336-lecture-animation` 云环境（绑定 `siddhartha-yz/animated-lectures`、`main` 分支）。
 2. 建议 **Install script** 遍历所有已建讲次安装依赖（避免只装 `l01`）：
 
 ```bash

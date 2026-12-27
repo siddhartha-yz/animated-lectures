@@ -98,7 +98,7 @@ python3 pipeline/gcp_vm.py sync-up
    ```bash
    gh auth login          # 登录 GitHub
    codex login            # 登录 ChatGPT / Codex CLI（不放本地 .env）
-   git clone https://github.com/siddhartha-yz/cs336-lecture-animation.git ~/cs336-lecture-animation
+   git clone https://github.com/siddhartha-yz/animated-lectures.git ~/cs336-lecture-animation
    cd ~/cs336-lecture-animation
 
    # 从同区私有 GCS 秒级拉回音频、BGM、原录与压缩包（0 流量费）

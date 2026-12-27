@@ -1,5 +1,7 @@
 # MIT 6.041｜概率系统分析与应用概率 · 25 讲动画源码
 
+[English guide & lecture index](README.en.md) · [中文首页](../README.zh-CN.md) · [课程预告](https://youtu.be/Q1uZLG6lWgg) · [YouTube 播放列表](https://www.youtube.com/playlist?list=PLXd2g7wCj67I)
+
 第 9 讲里，John Tsitsiklis 教授扔了 8 枚回形针，4 枚碰线，算出来 π ≈ 2。下面这帧就是他报出答案的那一刻。
 
 ![第 9 讲，八枚回形针，碰线的四枚标黄](example.png)
@@ -11,14 +13,14 @@
 需要 Git、Node.js 22 和 npm。只取动画引擎和课程源码，不需要下载课堂视频、音轨或模型。
 
 ```sh
-git clone --depth 1 --filter=blob:none --sparse --branch main https://github.com/siddhartha-yz/cs336-lecture-animation.git
-cd cs336-lecture-animation
+git clone --depth 1 --filter=blob:none --sparse --branch main https://github.com/siddhartha-yz/animated-lectures.git
+cd animated-lectures
 git sparse-checkout set studio mit6041
 npm ci --prefix studio --no-audit --no-fund
 node mit6041/frame.cjs L09 1799 example.png
 ```
 
-参数依次是**讲号、从正片开始算的秒数、输出文件**。试试 `L01 14` 看开场，或 `L10 350` 看教授停下讲解、动笔板书时的画面。要看第一枚回形针落下，用 FFmpeg 编码 180 帧：
+参数依次是**讲号、从正片开始算的秒数、输出文件**。试试 `L09 1881` 看一万次模拟的结果，或 `L10 350` 看离散与连续后验的对照。要看第一枚回形针落下，用 FFmpeg 编码 180 帧：
 
 ```sh
 node mit6041/frame.cjs L09 1765 - 180 | ffmpeg -v error -f rawvideo -pixel_format rgba -video_size 1920x1080 -framerate 60 -i - -c:v libx264 -pix_fmt yuv420p -threads 2 clip.mp4
