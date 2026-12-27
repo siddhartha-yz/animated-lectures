@@ -28,7 +28,7 @@
 | `local/voice/<slug>/` | 主控导演 Agent | **只读**。存放已签核的原录音、降噪干声、配乐或另行批准的配音、整幕母带 `acts/act*.wav` 与时长清单（不进 Git）。不得自行重新生成或替换配音。 |
 | `lectures/<slug>/` | **动画实现 Agent（你）** | **读写主战场**。由 `pipeline/scaffold_40m.py scaffold <slug>` 自动装配 `pipeline/templates/true3b1b/` v4 引擎；单幕开发仅修改授权分幕目录 `lectures/<slug>/src/acts/act<k>/`（及总装刷新子集字体 `public/fonts/`）。 |
 | `local/renders/<slug>/` | **宿主编排 / `render_host.py`** | **本地独占输出区（不进 Git，严禁上传 GCS）**。存放单幕与全片无硬字幕母片 MP4 及外挂字幕 sidecars（`.zh.srt`/`.en.srt`/`.zh.vtt`/`.zh.ass`）。 |
-| `editions/`、`film/`、`lectures/l01..l17/`、`lectures/l15-upper/` 及所有其他 OPEN PR | **已定版 / 独立工作流保护区** | **严禁触碰、覆盖或未经用户指令自动合并**。 |
+| `archive/cs336-l12/editions/`、`archive/cs336-l12/film/`、`lectures/l01..l17/`、`lectures/l15-upper/` 及所有其他 OPEN PR | **已定版 / 独立工作流保护区** | **严禁触碰、覆盖或未经用户指令自动合并**。 |
 
 ---
 

@@ -30,7 +30,7 @@ node mit6041/frame.cjs L09 1881 simulation.png
 | 课程 | 仓库里的内容 |
 | --- | --- |
 | [MIT 6.041 · 概率系统分析与应用概率](mit6041/) | 第 0 集预告和 25 讲动画源码。正片里老师的讲解、玩笑，连粉笔声都来自原课堂。 |
-| [Stanford CS336 · 从零构建语言模型](lectures/) | [第 1 讲](lectures/l01/)至[第 17 讲](lectures/l17/)工程已归档，另有[底稿](intake/)和[审片记录](reviews/)。 |
+| [Stanford CS336 · 从零构建语言模型](lectures/README.md) | 按讲查工程、底稿和审片记录，共 17 讲。另有[早期独立剪辑《能力的影子》](archive/cs336-l12/)。 |
 | Stanford CS229 · 机器学习 | 旧版[第 1 讲](lectures/cs229-l01/)和[第 2 讲](lectures/cs229-l02/)工程。 |
 
 想自己做动画，可以从 [Studio 绘图引擎](studio/)和[仓库导览](docs/)开始。

@@ -2,26 +2,23 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md)
 
-## From a lecture to a frame · 从成片找到代码
+## Find a lecture · 找课
 
-- **MIT 6.041** — [English guide](../mit6041/README.en.md) · [中文逐讲目录](../mit6041/)。这一套可以单独运行。先用 [frame.cjs](../mit6041/frame.cjs) 渲染，再对照[课堂板书时间表](../mit6041/L10/map.json)和[书写实现](../mit6041/L10/chalk.cjs)。
-- **Studio** — [Drawing engine](../studio/) · [3D surfaces](../studio/patterns/01_3d_surface.ts) · [Derivations](../studio/patterns/04_phase_swap_derivation.ts)。先读[文案原则](../studio/EDITORIAL.md)和[原声、板书与字幕](../studio/READING.md)。新课默认跟原声，旧例中的合成时钟和倒计时不用于原声课。
-- **Production** — [Workflow](production-flow.md) · [New course](new-course-quickstart.md) · [Music credits](../studio/MUSIC.md)。[导演与声音](../GEMINI.md)、[分幕制作](../AGENTS.md)和[画面规范](../production/cs336-lecture-animation/references/VISUAL_CONSTITUTION_v4.md)供制作时查阅。
-
-## Earlier projects · 早期工程
-
-The older projects share a directory layout. Follow one lecture ID across the tree, for example:
-
-| CS336 · L01 | 入口 |
+| Course | Start here · 入口 |
 | --- | --- |
-| Source material | [底稿与时间表](../intake/l01/) |
-| Animation | [场景工程](../lectures/l01/) |
-| Review | [审片记录](../reviews/l01/) |
+| MIT 6.041 | [All 25 lectures](../mit6041/README.en.md) · [中文逐讲目录](../mit6041/) · [Trailer](../mit6041/L00/) |
+| Stanford CS336 | [17 projects with notes and reviews](../lectures/README.md) · [L12 独立剪辑](../archive/cs336-l12/) · [L15 旧版](../lectures/l15-upper/) |
+| Stanford CS229 · MiniMax-M4 | [Earlier projects · 旧版工程](../lectures/README.md#other-projects) |
 
-- **CS336** — [L01–L17](../lectures/) · [L12 早期版本与发行包](../LECTURE12.md) · [L15 上集旧版](../lectures/l15-upper/)
-- **CS229** — [首讲](../lectures/cs229-l01/) · [第二讲](../lectures/cs229-l02/) · [旧版规划](cs229-roadmap.md)
-- **MiniMax-M4** — [Part 1](../lectures/minimax-m4-p1/) · [Part 2](../lectures/minimax-m4-p2/)
+For MIT 6.041, try the [frame renderer](../mit6041/frame.cjs). For the other courses, the project index connects each animation in [lectures](../lectures/) to its [source notes](../intake/) and [review records](../reviews/).
 
-Local media paths in these notes refer to the production machine. The [historical status snapshot](../PIPELINE_STATE.md) records an earlier stage of production.
+## Make an animation · 做动画
 
-旧工程里的 `local/` 指制作机器上的素材目录。仓库更名后，`production/cs336-lecture-animation/` 仍是脚本实际使用的路径。
+- **Start with the lecture.** [文案原则](../studio/EDITORIAL.md) · [原声、板书与字幕](../studio/READING.md) · [配乐与署名](../studio/MUSIC.md)。对照第 10 讲的[板书时间表](../mit6041/L10/map.json)和[书写实现](../mit6041/L10/chalk.cjs)，看老师停下来写字时动画怎么跟。
+- **Draw a scene.** [Studio](../studio/) · [3D surfaces](../studio/patterns/01_3d_surface.ts) · [Derivations](../studio/patterns/04_phase_swap_derivation.ts)。原声课按课堂节奏走，不套用旧例的合成时钟和倒计时。
+- **Produce a lecture.** [Pipeline](../pipeline/) · [制作流程](production-flow.md) · [新课指南](new-course-quickstart.md) · [导演与声音](../GEMINI.md) · [分幕制作](../AGENTS.md) · [视觉规范](../production/cs336-lecture-animation/references/VISUAL_CONSTITUTION_v4.md)。
+
+## Earlier versions · 查旧版
+
+- [CS336 L12 · 能力的影子](../archive/cs336-l12/) collects the old cuts, source files and editing tools. 从仓库根目录运行 `cd archive/cs336-l12` 后，旧版的 `film/`、`editions/` 和 `tools/` 相对路径仍然适用。
+- [Production snapshot · 2026-12-06](PIPELINE_STATE.md) · [CS229 旧版规划](cs229-roadmap.md) · [Codex Cloud](codex-cloud-setup.md) · [GCP](gcp-workstation-setup.md)。历史记录中的 `local/` 指制作机器上的素材目录。

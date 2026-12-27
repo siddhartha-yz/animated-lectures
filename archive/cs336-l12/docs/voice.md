@@ -1,6 +1,6 @@
 # v0.1.0：中文开头试听记录
 
-下文保留早期选声的输入与命令。当前的中文逐字稿和字级时钟见 [v3 工程](../editions/zh-v3/README.md)。
+下文保留早期选声的输入与命令。当时的中文逐字稿和字级时钟见 [v3 工程](../editions/zh-v3/README.md)。
 
 **输入**是本人录制的普通话参考音和它的准确转写；**输出**是 Drama 3 按参考音朗读既有中文稿。到这个检查点为止，中文成片仍用 Dylan，真人参考音未选定。此前用 Drama 3 做的原创合成音色试听是另一条实验，不是成片，也不是本轮要选的声源。
 
@@ -8,7 +8,7 @@
 
 用本地 [Fish Speech v3.0.0-beta](https://github.com/fishaudio/fish-speech/tree/v3.0.0-beta)，模型是 [fishaudio/drama-3 的固定版本](https://huggingface.co/fishaudio/drama-3/tree/78e5ab79e49aa9a25abe8799eff2c4d73a1c3216)。[上游安装说明](https://github.com/fishaudio/fish-speech/blob/v3.0.0-beta/docs/zh/install.md) 包括 CUDA、权重和共用的 S2-Pro codec。无需 Fish 商城 ID 或付费 API。
 
-在 Fish Speech 的已配置环境中运行。下列三个变量分别指向影片仓库、获准使用的原声、原声实际说的话；待生成的课程正文是第四个独立文件，已经随仓保存。
+在 Fish Speech 的已配置环境中运行。下列三个变量分别指向影片工程根目录（本仓库的 `archive/cs336-l12/`）、获准使用的原声、原声实际说的话；待生成的课程正文是第四个独立文件，已经随仓保存。
 
 ```bash
 # 在 fish-speech 源码根目录，使用分配给自己的 GPU

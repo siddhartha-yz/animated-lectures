@@ -1,5 +1,7 @@
 # 能力的影子
 
+[课程目录](../../lectures/README.md) · [CS336 系列第 12 讲](../../lectures/l12/) · [早期素材与署名](docs/credits.md)
+
 两个模型都得了 82 分。把它们转个面，才发现这个分数漏掉了什么。
 这部中文动画讲 [Stanford CS336 第 12 讲](https://stanford-cs336.github.io/spring2025/)：从困惑度、标准考卷和人类盲测，一路走到软件沙箱与训练数据污染。
 
@@ -11,10 +13,10 @@
 
 ## 从一镜继续
 
-克隆仓库后，直接画一帧困惑度的问句过渡：
+从仓库根目录出发，画一帧困惑度的问句过渡：
 
 ```sh
-cd editions/zh-v6.2
+cd archive/cs336-l12/editions/zh-v6.2
 /usr/bin/python3 复剪.py --still door2 2.35 --out build/困惑度过渡.png
 ```
 
