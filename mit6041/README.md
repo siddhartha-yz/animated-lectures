@@ -1,10 +1,12 @@
 # MIT 6.041｜概率系统分析与应用概率 · 25 讲动画源码
 
-[English guide & lecture index](README.en.md) · [中文首页](../README.zh-CN.md) · [课程预告](https://youtu.be/Q1uZLG6lWgg) · [YouTube 播放列表](https://www.youtube.com/playlist?list=PLXd2g7wCj67I)
+**[在 B 站看 MIT 概率论全 25 讲（推荐）](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=2)** · [课程预告](https://www.bilibili.com/video/BV1PVS7zwEgJ) · [YouTube 播放列表](https://www.youtube.com/playlist?list=PLXd2g7wCj67I)
+
+[English guide & lecture index](README.en.md) · [中文首页](../README.zh-CN.md) · [YouTube 预告](https://youtu.be/Q1uZLG6lWgg)
 
 第 9 讲里，John Tsitsiklis 教授扔了 8 枚回形针，4 枚碰线，算出来 π ≈ 2。下面这帧就是他报出答案的那一刻。
 
-![第 9 讲，八枚回形针，碰线的四枚标黄](example.png)
+[![第 9 讲，八枚回形针，碰线的四枚标黄](example.png)](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=10&t=1765)
 
 想看动画怎么做，先打开 [第 9 讲的投针代码](L09/part34.ts)。搜 `function clip` 看每枚回形针何时落下，搜 `const sim` 看后面的模拟。**8 枚来自课堂，10,000 次是计算机模拟**。固定种子 604109 的这次模拟有 3,229 次碰线，估计值约为 3.097。[逐次记录](L09/throws.csv)可用来核对。
 
@@ -28,37 +30,37 @@ node mit6041/frame.cjs L09 1765 - 180 | ffmpeg -v error -f rawvideo -pixel_forma
 
 输出为 **1080p、60 fps 的无声动画**。运行 `node mit6041/check.cjs` 可检查 25 讲的时间线、抽帧渲染并核对预告剪点。加一个输出目录参数可保存检查帧。
 
-## 按讲找代码
+## 按讲观看和查源码
 
-讲名链接到动画工程，右栏链接到 MIT OpenCourseWare 原课。每讲的 `lecture.json` 记录六章起止秒数、原片偏移和成片帧数。
+点讲号在 B 站观看，点讲名查看动画源码。右栏是 MIT OpenCourseWare 原课。每讲的 `lecture.json` 记录六章起止秒数、原片偏移和成片帧数。
 
-| 讲次 | 动画源码 | 原课 |
+| B 站观看 | 动画源码 | 原课 |
 | --- | --- | --- |
-| L01 | [概率模型与公理](L01/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-1-video/) |
-| L02 | [条件概率与贝叶斯法则](L02/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-2-video/) |
-| L03 | [独立性](L03/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-3-video/) |
-| L04 | [计数](L04/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-4-video/) |
-| L05 | [离散随机变量、概率质量函数与期望](L05/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-5-video/) |
-| L06 | [离散随机变量举例与联合概率质量函数](L06/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-6-video/) |
-| L07 | [多个离散随机变量](L07/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-7-video/) |
-| L08 | [连续随机变量](L08/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-8-video/) |
-| L09 | [多个连续随机变量](L09/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-9-video/) |
-| L10 | [连续型贝叶斯法则与导出分布](L10/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-10-video/) |
-| L11 | [导出分布、卷积、协方差与相关系数](L11/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-11-video/) |
-| L12 | [迭代期望、全方差与随机项数的和](L12/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-12-video/) |
-| L13 | [伯努利过程](L13/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-13-video/) |
-| L14 | [泊松过程（一）](L14/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-14-video/) |
-| L15 | [泊松过程（二）](L15/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-15-video/) |
-| L16 | [马尔可夫链（一）](L16/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-16-video/) |
-| L17 | [马尔可夫链（二）](L17/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-17-video/) |
-| L18 | [马尔可夫链（三）](L18/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-18-video/) |
-| L19 | [弱大数定律](L19/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-19-video/) |
-| L20 | [中心极限定理](L20/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-20-video/) |
-| L21 | [贝叶斯统计推断（一）](L21/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-21-video/) |
-| L22 | [贝叶斯统计推断（二）](L22/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-22-video/) |
-| L23 | [经典统计推断（一）](L23/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-23-video/) |
-| L24 | [经典统计推断（二）](L24/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-24-video/) |
-| L25 | [经典统计推断（三）](L25/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-25-video/) |
+| [L01](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=2) | [概率模型与公理](L01/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-1-video/) |
+| [L02](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=3) | [条件概率与贝叶斯法则](L02/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-2-video/) |
+| [L03](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=4) | [独立性](L03/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-3-video/) |
+| [L04](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=5) | [计数](L04/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-4-video/) |
+| [L05](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=6) | [离散随机变量、概率质量函数与期望](L05/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-5-video/) |
+| [L06](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=7) | [离散随机变量举例与联合概率质量函数](L06/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-6-video/) |
+| [L07](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=8) | [多个离散随机变量](L07/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-7-video/) |
+| [L08](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=9) | [连续随机变量](L08/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-8-video/) |
+| [L09](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=10) | [多个连续随机变量](L09/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-9-video/) |
+| [L10](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=11) | [连续型贝叶斯法则与导出分布](L10/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-10-video/) |
+| [L11](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=12) | [导出分布、卷积、协方差与相关系数](L11/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-11-video/) |
+| [L12](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=13) | [迭代期望、全方差与随机项数的和](L12/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-12-video/) |
+| [L13](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=14) | [伯努利过程](L13/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-13-video/) |
+| [L14](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=15) | [泊松过程（一）](L14/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-14-video/) |
+| [L15](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=16) | [泊松过程（二）](L15/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-15-video/) |
+| [L16](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=17) | [马尔可夫链（一）](L16/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-16-video/) |
+| [L17](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=18) | [马尔可夫链（二）](L17/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-17-video/) |
+| [L18](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=19) | [马尔可夫链（三）](L18/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-18-video/) |
+| [L19](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=20) | [弱大数定律](L19/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-19-video/) |
+| [L20](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=21) | [中心极限定理](L20/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-20-video/) |
+| [L21](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=22) | [贝叶斯统计推断（一）](L21/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-21-video/) |
+| [L22](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=23) | [贝叶斯统计推断（二）](L22/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-22-video/) |
+| [L23](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=24) | [经典统计推断（一）](L23/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-23-video/) |
+| [L24](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=25) | [经典统计推断（二）](L24/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-24-video/) |
+| [L25](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=26) | [经典统计推断（三）](L25/) | [视频](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/resources/lecture-25-video/) |
 
 ## 从画面找到实现
 
