@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: 课程制作流程与自检
+  - name: 新课试片
+    url: https://github.com/siddhartha-yz/animated-lectures/blob/main/docs/new-course-quickstart.md
+    about: 从 MIT 6.041 的投针实验和板书推导开始
+  - name: 制作与验收
     url: https://github.com/siddhartha-yz/animated-lectures/blob/main/docs/production-flow.md
-    about: 查看完整状态机、目录边界与本地自检命令
+    about: 核对课程来源、原声、板书、字幕和交付版本

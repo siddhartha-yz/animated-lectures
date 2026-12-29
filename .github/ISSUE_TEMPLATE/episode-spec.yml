@@ -1,82 +1,44 @@
-name: "Episode Spec（v6 One-Pass Gold · 原生多 Agent / Swarm 制作单）"
-description: "由主控导演 Agent 完成一手真源定稿、TTS 与声码器崩坏质检后，启动原生多 Agent / Swarm 分幕精炼 Cinema 实现"
-title: "[Episode] cs229-l01 - "
-labels: ["stage:ready-for-dev", "type:episode"]
+name: 课程制作
+description: 指明原课和工作范围，约定试片、修订或整讲的验收方式
+title: "[Episode] "
 body:
   - type: markdown
     attributes:
       value: |
-        本单遵循 **v6 One-Pass Gold** 规范（已永久退役旧 Codex 派单流程）。
-        由主控导演 Agent 在完成一手原录（`yt-dlp`）+ 官方讲义精编（**LLM 不参与文字创作**）、Gemini TTS 整幕定轨与 `[TTS-GLITCH-SILENCE]` 质检后创建。
-        原生多 Agent / Swarm 认领后请将标签切为 `stage:in-progress`，并在独立 worktree 内严格遵循根目录 `AGENTS.md` 与 `VISUAL_CONSTITUTION_v3.md`。
+        先核对[原课和底本](https://github.com/siddhartha-yz/animated-lectures/blob/main/studio/EDITORIAL.md)，再按[原声阅读版](https://github.com/siddhartha-yz/animated-lectures/blob/main/studio/READING.md)安排。请勿上传录音、私人邮件、音乐或凭据。
   - type: input
     id: episode_id
     attributes:
-      label: "讲次 Slug"
-      description: "如 cs229-l01、cs229-l02、cs229-d01、minimax-m4-p2、phys101-l01"
-      placeholder: "cs229-l02"
+      label: 课程、版本与讲次
+      placeholder: MIT 6.041 · Fall 2013 · L10
     validations:
       required: true
   - type: dropdown
     id: scope
     attributes:
-      label: "本轮实现范围"
+      label: 本次目标
       options:
-        - "Pilot 样板幕定调（确立本集 kit.ts 与 3B1B Cinema v3 质感基准）"
-        - "Act k/K 分幕并行实现（Swarm 独立 worktree 分片）"
-        - "整集总装、零 Swap 出片与一次过审五步签核"
-        - "局部精修 / 增量重渲"
-    validations:
-      required: true
-  - type: dropdown
-    id: voice_profile
-    attributes:
-      label: "锁定语音配置"
-      options:
-        - "CS229 中文教授音色 Vertex AI (global) Algieba (gemini-3.8-flash-tts / gemini:Algieba，零连字符清洗)"
-        - "英文原声默认 Orus (gemini-3.8-flash-tts，145-170 wpm)"
-        - "其他课程自定义 speaker_persona"
-    validations:
-      required: true
-  - type: input
-    id: intake_ref
-    attributes:
-      label: "已锁定的 Intake 目录与 Commit（一手真源）"
-      description: "标明 intake/<slug>/ 路径、一手原录/讲义出处与锁稿 Commit SHA（动画实现 Agent 严禁修改该目录）"
-      placeholder: "intake/cs229-l02/ @ <commit-sha> (local/transcripts/cs229-l02 + main_notes.pdf Ch.1)"
-    validations:
-      required: true
-  - type: input
-    id: local_voice_path
-    attributes:
-      label: "本机已锁定的 TTS 音轨与 0.05s 词钟路径（不进 Git）"
-      description: "已通过 act_audio.py verify-boundaries --verify-stt 与 cloud_align.py --mode stt 的清单路径"
-      placeholder: "local/voice/cs229-l02/voice-manifest.json"
+        - 底本核对与时间定位
+        - 样片
+        - 整讲制作
+        - 局部修订
+        - 成片复核
     validations:
       required: true
   - type: textarea
-    id: visual_plan
+    id: sources
     attributes:
-      label: "精炼 3B1B Cinema 核心数学舞台与视觉约束"
-      description: "列出本轮标志性 3D 数学舞台（cinema3d.ts）、关键方程与 VISUAL_CONSTITUTION_v3.md 重点约束"
-      placeholder: |
-        - 核心 3D / 2D 数学舞台：...
-        - 必须保持：55%–70% 纯黑呼吸留白、gradRect 平滑渐变、焦点克制 glow、单条 g.tex 分色书写
-        - 零容忍 Hard Bans：0 PPT 标题/角标、0 顶部横幅、0 g.glass()、0 灰线占位框、0 横拼 g.tex、0 公式重叠、0 标签裁边（>=40px 边距）、0 字幕区侵入
+      label: 一手来源与范围
+      description: 提供公开原课链接或原著版次，注明原片起止时间、对应页码或整讲范围。分清原片与成片时间。
     validations:
       required: true
-  - type: checkboxes
+  - type: textarea
+    id: timing
+    attributes:
+      label: 原声与画面
+      description: 哪些推导、停笔或课堂互动需要跟随？已有可复用的板书、字幕或混音记录吗？尚未核实的地方请标明。
+  - type: textarea
     id: acceptance
     attributes:
-      label: "v6 One-Pass Gold 验收清单（提交 OPEN PR 前逐项确认）"
-      options:
-        - label: "仅在独立 worktree 修改授权目录 lectures/<slug>/，未改动 intake/<slug>/、主检出目录或其他 OPEN PR"
-          required: true
-        - label: "所有镜头帧数、提问后 180f 思考窗与逐词节拍严格由 voice-manifest.json 与 word-timings.json 驱动（零本地 Whisper）"
-          required: true
-        - label: "已通过 lecture.py check、act_audio.py verify-boundaries --verify-stt（0 [TTS-GLITCH-SILENCE]）、check_palette.py、check_guardrails.py --strict-sub-coverage --strict-gold、unittest、rebuild-font.py、typecheck 与 check:frames"
-          required: true
-        - label: "严格零违规 VISUAL_CONSTITUTION_v3.md 十二条 Hard Bans，且完整保留 3D 舞台 / 渐变 / 克制柔光 / 流带质感"
-          required: true
-        - label: "已完成零 Swap 低负载原生出片（--engine native --low-priority --native-workers 3 --no-subtitles）、Vertex 外挂字幕（--workers 3、0 覆盖断档、1s mov_text）与五步 One-Pass Signoff（ffprobe + 1080p PNG 目视 + 实耳抽听），PR 保持 OPEN 等用户确认"
-          required: true
+      label: 交付与验收
+      description: 写明要检查的画面、声音、字幕或来源。涉及发布时分别说明原课、图文与音乐的使用范围。
