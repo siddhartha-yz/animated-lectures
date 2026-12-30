@@ -1,0 +1,59 @@
+{
+  "sourceFrames": [0, 223970],
+  "sections": {
+    "a": [0, 23756],
+    "b": [23756, 46475],
+    "c": [46475, 69668],
+    "d": [69668, 98480],
+    "e": [98480, 120857],
+    "f": [120857, 154067],
+    "g": [154067, 189274],
+    "h": [189274, 200972],
+    "i": [200972, 223970]
+  },
+  "dips": ["d", "g"],
+  "topics": {
+    "a": "Loss, SGD and differentiable circuits",
+    "b": "Linear cost of differentiation",
+    "c": "Second derivatives and Hessian-vector products",
+    "d": "The chain rule and the transpose of a Jacobian",
+    "e": "Composing backward functions",
+    "f": "Parameter gradients and scheduling the backward pass",
+    "g": "Linear layers and the gradient of one weight",
+    "h": "One edge and the outer product",
+    "i": "Activations and the cost of backpropagation"
+  },
+  "sourceCues": {
+    "a": [1, 121],
+    "b": [122, 236],
+    "c": [237, 357],
+    "d": [358, 497],
+    "e": [498, 605],
+    "f": [606, 760],
+    "g": [761, 905],
+    "h": [906, 957],
+    "i": [958, 1071]
+  },
+  "review": [[42108, "运算次数与参数个数"], [109950, "计算图重新分组"], [192408, "连线和权重矩阵"]],
+  "captionGaps": [
+    [17486, 17992],
+    [24046, 24462],
+    [25709, 26095],
+    [30554, 30940],
+    [86663, 87658],
+    [101444, 101753],
+    [113195, 113585],
+    [120517, 120857],
+    [132760, 133675],
+    [146200, 146842],
+    [152561, 153050],
+    [153126, 154018],
+    [171909, 172568],
+    [174074, 174410],
+    [185018, 185341],
+    [191988, 192481],
+    [203959, 204317],
+    [205174, 206252],
+    [219399, 219767]
+  ]
+}

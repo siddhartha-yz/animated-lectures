@@ -1,0 +1,39 @@
+{
+  "sourceFrames": [0, 293845],
+  "sections": {
+    "a": [0, 35212],
+    "b": [35212, 58242],
+    "c": [58242, 85938],
+    "d": [85938, 124853],
+    "e": [124853, 167524],
+    "f": [167524, 197111],
+    "g": [197111, 234759],
+    "h": [234759, 261735],
+    "i": [261735, 293845]
+  },
+  "dips": ["b", "d", "e", "f", "h", "i"],
+  "topics": {
+    "a": "Generative models",
+    "b": "The multivariate Gaussian",
+    "c": "Covariance and geometry",
+    "d": "Gaussian discriminant analysis",
+    "e": "Joint likelihood and parameter estimates",
+    "f": "The decision boundary",
+    "g": "GDA and logistic regression",
+    "h": "Diffusion and generative pretraining",
+    "i": "Naive Bayes"
+  },
+  "sourceCues": {
+    "a": [1, 277],
+    "b": [278, 463],
+    "c": [464, 701],
+    "d": [702, 1006],
+    "e": [1007, 1343],
+    "f": [1344, 1574],
+    "g": [1575, 1881],
+    "h": [1882, 2107],
+    "i": [2108, 2348]
+  },
+  "review": [[57720, "旋转中的坐标"], [79440, "等高线和条件关系图"], [246960, "咖啡桌上的玩笑"]],
+  "captionGaps": [[47442, 47851], [238717, 239025]]
+}

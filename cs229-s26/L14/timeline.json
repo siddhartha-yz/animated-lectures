@@ -1,0 +1,61 @@
+{
+  "sourceFrames": [0, 279070],
+  "sections": {
+    "a": [0, 37076],
+    "b": [37076, 59737],
+    "c": [59737, 93421],
+    "d": [93421, 104530],
+    "e": [104530, 140252],
+    "f": [140252, 154883],
+    "g": [154883, 178481],
+    "h": [178481, 208319],
+    "i": [208319, 238438],
+    "j": [238438, 260458],
+    "k": [260458, 279070]
+  },
+  "dips": [],
+  "topics": {
+    "a": "Subwords, token IDs and byte-pair encoding",
+    "b": "Sequence distributions and token embeddings",
+    "c": "Beginning of sequence, logits and conditional probabilities",
+    "d": "Likelihood and autoregressive generation",
+    "e": "Temperature, top-k sampling and the training objective",
+    "f": "Inside the Transformer",
+    "g": "Single-head attention, queries and keys",
+    "h": "Attention weights, value vectors and token interaction",
+    "i": "Matrix form and the causal mask",
+    "j": "Parallel attention heads and output projection",
+    "k": "Residual connections and attention complexity"
+  },
+  "sourceCues": {
+    "a": [1, 222],
+    "b": [223, 347],
+    "c": [348, 509],
+    "d": [510, 571],
+    "e": [572, 757],
+    "f": [758, 834],
+    "g": [835, 954],
+    "h": [955, 1116],
+    "i": [1117, 1250],
+    "j": [1251, 1355],
+    "k": [1356, 1460]
+  },
+  "review": [[12708, "词元切分"], [114930, "跨句写完分母"], [166848, "输入向量与下标"]],
+  "captionGaps": [
+    [64779, 65105],
+    [74242, 74669],
+    [114541, 114974],
+    [131486, 131831],
+    [133451, 133892],
+    [135067, 135447],
+    [139610, 140064],
+    [155033, 155660],
+    [156569, 156920],
+    [179375, 179863],
+    [212219, 212783],
+    [236119, 236441],
+    [236647, 236981],
+    [237859, 238438],
+    [243263, 243758]
+  ]
+}
