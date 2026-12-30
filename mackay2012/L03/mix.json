@@ -1,0 +1,38 @@
+{
+  "sampleRate": 48000,
+  "samples": 146688000,
+  "sharedGainDb": -1.1,
+  "levels": [
+    {"lufs": -22.0, "range": 9.5, "dbtp": -6.4},
+    {"lufs": -22.0, "range": 9.5, "dbtp": -6.5}
+  ],
+  "gapDb": -79,
+  "gaps": [
+    [282.88, 284.02],
+    [338.34, 339.1],
+    [714.86, 716.06],
+    [1341.22, 1343.32],
+    [1803.2, 1805.26],
+    [2206.02, 2207.88]
+  ],
+  "room": [
+    [1554.2, 1567.4, 9, "粉笔尖响与教授模仿"]
+  ],
+  "people": [
+    [1706, 1724.2, 8, "开奖和欢呼"]
+  ],
+  "trim": [
+    [85, 104, -2.1, 6, 5, "教师降低音量重述熵的定义"],
+    [1148, 1168, -1.5, 4, 6, "命中潜艇后回黑板口算，给分式和敲击留位"]
+  ],
+  "cues": [
+    {"start": 0, "end": 183, "song": "Clarity", "offset": 0.4, "up": 3, "down": 15, "target": 20, "reason": "回看信息量、二进制文件和称重", "measured": 20.328},
+    {"start": 226, "end": 548, "song": "Sixes", "offset": 0.4, "up": 9, "down": 15, "target": 21.5, "reason": "猜数与二进制，原课两次短缺音都在同一段内", "measured": 21.504},
+    {"start": 639, "end": 754, "song": "Trinkets", "offset": 0, "up": 8, "down": 13, "target": 21.5, "reason": "给物品取名字和衣物标签，保留原片讨论时间", "measured": 21.524},
+    {"start": 851, "end": 1365, "song": "Fives", "offset": 0, "up": 10, "down": 18, "target": 21.5, "reason": "潜艇游戏从第一个回答到累计信息量，保持到彩票讨论提示，随后留出学生发言", "measured": 21.574},
+    {"start": 1504, "end": 1829, "song": "Spirals", "offset": 0, "up": 9, "down": 15, "target": 21.5, "reason": "程序开奖、三组同学与回到千位问题。分组建议另留课堂声", "measured": 21.523},
+    {"start": 2000, "end": 2281, "song": "Endpoint", "offset": 0, "up": 11, "down": 17, "target": 22, "reason": "正态近似、计算总票数和修正上限，组合数与阶乘留给板书", "measured": 22.011},
+    {"start": 2611, "end": 2860, "song": "Serendipity", "offset": 2, "up": 9, "down": 15, "target": 21.5, "reason": "给彩票取短名，用同一袋彩票压缩和解压", "measured": 21.516},
+    {"start": 2870, "end": 3042, "song": "Centroid", "offset": 154, "up": 10, "down": 16, "target": 21.5, "reason": "信源编码定理、典型集与实际文件，练习与道别留白", "measured": 21.499}
+  ]
+}

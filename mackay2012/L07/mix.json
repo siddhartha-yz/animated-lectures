@@ -1,0 +1,44 @@
+{
+  "sampleRate": 48000,
+  "samples": 134760000,
+  "sharedGainDb": -1.3,
+  "levels": [
+    {"lufs": -22.0, "range": 9.5, "dbtp": -6.2},
+    {"lufs": -21.9, "range": 9.5, "dbtp": -6.1}
+  ],
+  "gapDb": -79,
+  "gaps": [
+    [881.16, 884.52],
+    [1700.0, 1704.5],
+    [2182.52, 2185.78],
+    [2350.18, 2354.24],
+    [2482.3, 2486.8],
+    [2683.82, 2688.26]
+  ],
+  "room": [
+    [660, 672, 7, "矩阵逐行落笔"],
+    [940, 963, 8, "似然与先验"],
+    [1355, 1370, 7, "两条支路"],
+    [1543, 1558, 7, "补概率"],
+    [1901, 1922, 7, "熵的代入"],
+    [2626, 2643, 8, "下括号与最后一行"]
+  ],
+  "people": [
+    [2192, 2196, 18, "擦板后学生说均匀"],
+    [2210, 2213, 15, "两比特"],
+    [2454, 2460, 15, "三项概率"],
+    [2697.6, 2699.7, 18, "三个权重"],
+    [2713, 2716, 17, "一比特"]
+  ],
+  "trim": [],
+  "cues": [
+    {"start": 0, "end": 288, "song": "Reflections", "offset": 0, "up": 2.4, "down": 17, "target": 21.3, "reason": "三扇门到后验，给演示留一个完整乐句", "measured": 21.299},
+    {"start": 366, "end": 650, "song": "Transformation", "offset": 8, "up": 12, "down": 13, "target": 21.75, "reason": "回到熵图和信道，收在非对称例子", "measured": 21.749},
+    {"start": 689, "end": 1002, "song": "Sixes", "offset": 3, "up": 9, "down": 14, "target": 21.45, "reason": "打字机、翻转和课堂投票，穿过第一次讨论", "measured": 21.449},
+    {"start": 1166, "end": 1410, "song": "Serendipity", "offset": 4, "up": 12, "down": 15, "target": 22, "reason": "换观测后回看结果，两条计算路径", "measured": 21.999},
+    {"start": 1481, "end": 1764, "song": "Centroid", "offset": 1, "up": 12, "down": 18, "target": 21.9, "reason": "另一种计算沿熵函数走到极大值，保留补图时间", "measured": 21.899},
+    {"start": 1864, "end": 2090, "song": "Quaternions", "offset": 8, "up": 11, "down": 14, "target": 22.2, "reason": "把输入分布作为变量来证明容量", "measured": 22.199},
+    {"start": 2120, "end": 2406, "song": "Heartbeat", "offset": 10, "up": 11, "down": 16, "target": 21.9, "reason": "从硬盘到四个符号和混淆信道，穿过两次讨论", "measured": 21.899},
+    {"start": 2410, "end": 2739, "song": "Spirals", "offset": 9, "up": 12, "down": 17, "target": 21.7, "reason": "从三张卡的条件概率到投票，再移去中间的卡，保留末题讨论", "measured": 21.699}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "sampleRate": 48000,
+  "samples": 163672800,
+  "sharedGainDb": -1.6,
+  "levels": [
+    {"lufs": -22.0, "range": 10.6, "dbtp": -6.2},
+    {"lufs": -22.0, "range": 10.4, "dbtp": -6.3}
+  ],
+  "gapDb": -79,
+  "gaps": [
+    [1929.26, 1930.98]
+  ],
+  "room": [
+    [203.4, 212.8, 8, "典型集宽度的板书"],
+    [2478.6, 2491.2, 8, "擦板与完备码定义"]
+  ],
+  "people": [],
+  "trim": [
+    [1692, 1712, -4.2, 6, 6, "移去另一块板时人声较轻，压低这一句下的旋律"],
+    [3239.8, 3245.5, -4, 4.8, 6, "四个拟声与四个概率同步，避免拨音与嘴里的声音混淆"],
+    [3267.8, 3287, -1.8, 6, 6, "留出合并时的轻声读数、板擦和粉笔声"]
+  ],
+  "cues": [
+    {"start": 0, "end": 262, "song": "Zeta", "offset": 0.4, "up": 4, "down": 16, "target": 20, "reason": "从冗余文件回到典型集的宽度，留出写高斯尾部的粉笔声", "measured": 19.999},
+    {"start": 291, "end": 545, "song": "Quantum Blue", "offset": 32, "up": 10, "down": 17, "target": 21.5, "reason": "回到《爱玛》，引出符号码和 cabb 的逐符号编码", "measured": 21.499},
+    {"start": 597, "end": 900, "song": "Gnomon", "offset": 0, "up": 11, "down": 18, "target": 21.5, "reason": "期望码长、四个字母的熵与唯一可译性", "measured": 21.499},
+    {"start": 950, "end": 1209, "song": "Euler's Clock", "offset": 0, "up": 9, "down": 15, "target": 21.5, "reason": "前三种码的零和分隔符，第四种码的歧义留给学生来找", "measured": 21.568},
+    {"start": 1490, "end": 1813, "song": "Reflections", "offset": 0, "up": 10, "down": 16, "target": 21.5, "reason": "第六种码、码树和第七种码，反向读码字时为学生让位", "measured": 21.654},
+    {"start": 1855, "end": 2041, "song": "Quaternions", "offset": 91, "up": 9, "down": 15, "target": 21.5, "reason": "缩短期望码长，陪过讨论提示，之后 C5 的轻声回答保留原声", "measured": 21.513},
+    {"start": 2100, "end": 2455, "song": "Occlusion", "offset": 0, "up": 11, "down": 17, "target": 21.5, "reason": "灌水手套与符号编码超市，沿同一段进入克拉夫特不等式", "measured": 21.499},
+    {"start": 2515, "end": 2717, "song": "Fractals", "offset": 4, "up": 10, "down": 18, "target": 22, "reason": "理想码长与归一化，代回期望、擦板玩笑和 KL 推导不铺乐", "measured": 21.999},
+    {"start": 3057, "end": 3396, "song": "Machinery", "offset": 0, "up": 10, "down": 17, "target": 21.5, "reason": "构造哈夫曼树，一直跟到从根读码和阅读安排，致谢前收束", "measured": 21.745}
+  ]
+}

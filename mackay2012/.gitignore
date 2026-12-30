@@ -1,0 +1,23 @@
+# Course inputs, local output, transcripts and reader indexes stay private.
+cache/
+subs/
+parts/
+source/
+*.html
+!reader/template.html
+*.srt
+*.vtt
+*.ass
+*.f32
+*.npy
+*.png
+*.pdf
+*.m3u
+*.tsv
+!L??/board.tsv
+*.eml
+*.mka
+*.opus
+*.webm
+*.tex
+*.aux
