@@ -7,6 +7,7 @@
 | Course | What's here · 仓库中的版本 | Start here · 入口 |
 | --- | --- | --- |
 | MIT 6.041 | 25 讲原声阅读版的动画源码、时间表和混音记录 | **[B 站全集](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=2)** · [中文逐讲目录](../mit6041/) · [English index](../mit6041/README.en.md) · [预告](../mit6041/L00/) |
+| David MacKay · Cambridge 2012 | 信息论、模式识别与神经网络 16 讲，含板书、动态混音和随课阅读器 | [中文逐讲目录](../mackay2012/) · [English index](../mackay2012/README.en.md) · [制作规范](../mackay2012/PRODUCTION.md) |
 | Stanford CS336 | 已归档的 17 讲及早期剪辑 | [工程、底稿与审片记录](../lectures/README.md) · [L12 独立剪辑](../archive/cs336-l12/) · [L15 旧版](../lectures/l15-upper/) |
 | Stanford CS229 | 旧版前两讲工程 | [按讲查找](../lectures/README.md#other-projects) · [当时的规划](cs229-roadmap.md) |
 | MiniMax-M4 | 上下两集旧版工程 | [工程和来源](../lectures/README.md#other-projects) |
@@ -20,6 +21,8 @@
 ## Which tools belong together · 工程依赖
 
 [MIT 6.041](../mit6041/) 直接加载 [Studio 绘图引擎](../studio/core/)和字体，使用课程自己的时间表。[Studio CLI](../studio/bin/studio) 处理 `studio/projects/` 下有独立清单的工程。两种入口共享绘制能力，项目数据格式各自独立。
+
+[MacKay 信息论](../mackay2012/) 使用课程自己的 [Canvas 和 MathJax 版本](../mackay2012/package-lock.json)，共用 [Studio 字体](../studio/assets/fonts/)。运行 `node mackay2012/frame.cjs L16 412 --where` 可以从播放器时间找到课堂原片、板书动作和分幕入口。查时间无需安装绘图依赖。
 
 旧版 [lectures](../lectures/) 通过讲次关联 [intake](../intake/) 和 [reviews](../reviews/)。继续复现时，按对应版本使用 [pipeline](../pipeline/) 和 [production](../production/) 中的工具。保留这些路径可以让旧脚本、CI 和历史审片链接继续工作。
 
