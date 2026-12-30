@@ -1,0 +1,36 @@
+{
+  "sampleRate": 48000,
+  "samples": 146827200,
+  "sharedGainDb": -1.3,
+  "levels": [
+    {"lufs": -22.0, "range": 11.5, "dbtp": -6.6},
+    {"lufs": -22.0, "range": 10.6, "dbtp": -6.7}
+  ],
+  "gapDb": -79,
+  "gaps": [
+    [1260.08, 1263.78],
+    [1443.26, 1446.32],
+    [2347.42, 2350.3]
+  ],
+  "room": [
+    [875, 888.6, 8, "写完目标长度"],
+    [1762.4, 1798.5, 7, "邻座讨论与擦板"]
+  ],
+  "people": [
+    [1803, 1819.5, 10, "第一组同学提议"],
+    [2486, 2506.3, 8, "连续修正分组"]
+  ],
+  "trim": [
+    [1352, 1442.6, -2.8, 4.8, 4.6, "教师补录比现场近，前后只调音乐，保留原片静音的衔接"]
+  ],
+  "cues": [
+    {"start": 0, "end": 180, "song": "Ongoing", "offset": 0, "up": 3.4, "down": 15, "target": 20, "reason": "回看可靠通信，读《爱玛》前留出安静", "measured": 19.999},
+    {"start": 290, "end": 529, "song": "Quaternions", "offset": 0, "up": 9, "down": 15, "target": 21.5, "reason": "压缩的次序和有偏硬币，系综定义单独留给板书", "measured": 21.499},
+    {"start": 664, "end": 1008, "song": "Resonance", "offset": 0, "up": 9, "down": 17, "target": 21.5, "reason": "单个结果的信息量、文件长度和独立性，随后加法推导与熵只留课堂", "measured": 21.504},
+    {"start": 1220, "end": 1550, "song": "Heartbeat", "offset": 0.4, "up": 9, "down": 15, "target": 21.5, "reason": "十二球称重。讨论、教师补录、短暂缺音和接回现场都不切歌", "measured": 22.446},
+    {"start": 1570, "end": 1820, "song": "The Wallis Ballade", "offset": 0, "up": 9, "down": 16, "target": 22, "reason": "四对四与三种结果，陪过邻座讨论和擦板，退到学生提议之后", "measured": 22.033},
+    {"start": 1995, "end": 2200, "song": "Fractals", "offset": 59, "up": 11, "down": 17, "target": 22, "reason": "比较第二次称重的分布，给分数回答让位", "measured": 22.014},
+    {"start": 2296, "end": 2604, "song": "Transformation", "offset": 0, "up": 9, "down": 16, "target": 21.5, "reason": "最大熵、分蛋糕与分组修正，之后整段相关性提问只留原声", "measured": 21.52},
+    {"start": 2788, "end": 3049, "song": "Focal Point", "offset": 0, "up": 10, "down": 17, "target": 21.5, "reason": "有偏硬币彩票、纠错码与练习，末句前淡出", "measured": 21.499}
+  ]
+}

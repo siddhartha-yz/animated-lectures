@@ -1,0 +1,45 @@
+{
+  "sampleRate": 48000,
+  "samples": 180381600,
+  "sharedGainDb": -1.5,
+  "levels": [
+    {"lufs": -22.1, "range": 9.6, "dbtp": -6.3},
+    {"lufs": -22.0, "range": 9.5, "dbtp": -6.0}
+  ],
+  "gapDb": -79,
+  "gaps": [],
+  "room": [
+    [124, 174, 7, "五个叶子合并"],
+    [187, 240, 7, "板书里长边跨过权重"],
+    [1048, 1064, 8, "第二个观察"],
+    [1298, 1310, 7, "填表中的微小概率"],
+    [1580, 1621, 7, "小结板书"],
+    [2126, 2141, 8, "区间定义下行"],
+    [2558, 2568, 7, "补出源串的区间"],
+    [3052, 3066, 7.5, "记下二进制串的长度"],
+    [3392, 3408, 7.5, "两组字母表"]
+  ],
+  "people": [
+    [248, 251, 19, "前缀码提问"],
+    [2406, 2409, 15, "操作软件的低声确认"],
+    [2676.5, 2685, 15, "投影前压低的声音"],
+    [2854.8, 2857, 17, "放大过头"],
+    [2972.7, 2981, 18, "寻找字母 Q"],
+    [3608, 3613, 17, "找字母和口误"],
+    [3619.5, 3622, 16, "念出 generation"]
+  ],
+  "trim": [],
+  "cues": [
+    {"start": 0, "end": 380, "song": "Fragments", "offset": 0, "up": 2.9, "down": 17, "target": 21.4, "reason": "五个等权符号开始汇合，从枝叶走到前缀性质", "measured": 21.399},
+    {"start": 438, "end": 550, "song": "Trinkets", "offset": 1, "up": 9, "down": 13, "target": 22.1, "reason": "加一究竟丢掉什么，硬币例子之后给真实猜字的教室留出空间", "measured": 22.099},
+    {"start": 877, "end": 1389, "song": "Fives", "offset": 2, "up": 14, "down": 20, "target": 21.8, "reason": "从猜完的标题，到改变预测分布，再回到极偏硬币的平均码长", "measured": 21.799},
+    {"start": 1433, "end": 1752, "song": "Heartbeat", "offset": 4, "up": 11, "down": 18, "target": 22.15, "reason": "分块猜测，传到隔壁教室，双胞胎提问之前停住", "measured": 22.149},
+    {"start": 1827, "end": 1917, "song": "Hypothesis", "offset": 0, "up": 9, "down": 12, "target": 21.65, "reason": "取出算术编码的头两个模型", "measured": 21.649},
+    {"start": 1961, "end": 2274, "song": "Sixes", "offset": 5, "up": 10, "down": 15, "target": 22.1, "reason": "预言机给条件概率，二进制区间逐位缩小到文件小数", "measured": 22.099},
+    {"start": 2308, "end": 2623, "song": "Endpoint", "offset": 2, "up": 13, "down": 16, "target": 21.75, "reason": "双区间初次展开，从鼠标复位贯穿到嵌套区间的例子", "measured": 21.749},
+    {"start": 2633, "end": 3002, "song": "Resonance", "offset": 1, "up": 12, "down": 15, "target": 21.85, "reason": "两种硬币和英语模型的放大操作，解码之前收住", "measured": 21.849},
+    {"start": 3031, "end": 3335, "song": "Transformation", "offset": 1, "up": 11, "down": 17, "target": 22.15, "reason": "从长度上界回到两列区间，跟着证明到条件概率数目", "measured": 22.149},
+    {"start": 3371, "end": 3505, "song": "Serendipity", "offset": 10, "up": 11, "down": 15, "target": 21.95, "reason": "任意字母表以及几种不同应用", "measured": 21.949},
+    {"start": 3542, "end": 3757, "song": "Spirals", "offset": 0, "up": 11, "down": 10, "target": 21.6, "reason": "方向倒过来，鼠标在字符里漫游，留给最后的练习", "measured": 21.599}
+  ]
+}
