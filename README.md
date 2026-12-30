@@ -2,7 +2,7 @@
 
 **[Watch all 25 MIT 6.041 lectures on Bilibili (recommended)](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=2)** · [Trailer](https://www.bilibili.com/video/BV1PVS7zwEgJ) · [YouTube playlist](https://www.youtube.com/playlist?list=PLXd2g7wCj67I)
 
-[简体中文](README.zh-CN.md) · [MIT 6.041 source](mit6041/README.en.md) · [MacKay source](mackay2012/README.en.md) · [YouTube trailer](https://youtu.be/Q1uZLG6lWgg)
+[简体中文](README.zh-CN.md) · [MIT 6.041 source](mit6041/README.en.md) · [MacKay source](mackay2012/README.en.md) · [CS229 source](cs229-s26/README.en.md) · [YouTube trailer](https://youtu.be/Q1uZLG6lWgg)
 
 I started animating lectures for my own study. I wanted to hear the professor explain a proof and still see the previous line when I needed it.
 
@@ -44,8 +44,8 @@ The number after `L09` is the time in seconds. [Render a moving clip or find a s
 | [MIT 6.041 · Probabilistic Systems Analysis and Applied Probability](mit6041/README.en.md) | Animation source for all 25 lectures and the trailer. The videos keep the original classroom audio, down to the sound of chalk. |
 | [David MacKay · Information Theory, Pattern Recognition, and Neural Networks](mackay2012/README.en.md) | Animation source for all 16 lectures, board timings and a searchable local player. [Watch a random walk become a histogram.](mackay2012/examples/walk.gif) |
 | [Stanford CS336 · Language Modeling from Scratch](lectures/README.md) | All 17 projects, source notes and reviews. The [earlier L12 film](archive/cs336-l12/) is a separate edit. |
-| Stanford CS229 · Machine Learning | Earlier versions of [Lecture 1](lectures/cs229-l01/) and [Lecture 2](lectures/cs229-l02/). |
+| [Stanford CS229 · Machine Learning, Spring 2026](cs229-s26/README.en.md) | Animation source for 17 lectures. [Follow one edge from a network to its weight matrix](cs229-s26/examples/edge.gif) or [find a scene by timestamp](cs229-s26/SCENES.md). Earlier projects for [Lecture 1](lectures/cs229-l01/) and [Lecture 2](lectures/cs229-l02/) remain separate. |
 
 For the drawing engine and production notes, see [Studio](studio/) and the [repository guide](docs/).
 
-These are independent study projects. Thanks to John Tsitsiklis, [MIT OpenCourseWare](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/), and [David MacKay](https://www.inference.org.uk/itprnn_lectures/) for making the lectures available. Thanks to Vincent Rubinetti for the music. The recordings and music are not included. See the credits and reuse notes for [MIT 6.041](mit6041/README.en.md#credits-and-reuse) and [MacKay](mackay2012/README.en.md#credits-and-reuse).
+These are independent study projects. Thanks to John Tsitsiklis, [MIT OpenCourseWare](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/), [David MacKay](https://www.inference.org.uk/itprnn_lectures/), Stanford Online, Tengyu Ma and Chris Ré for making the lectures available. Thanks to Vincent Rubinetti for the music. The recordings and music are not included. See the credits and reuse notes for [MIT 6.041](mit6041/README.en.md#credits-and-reuse), [MacKay](mackay2012/README.en.md#credits-and-reuse) and [CS229](cs229-s26/README.en.md#credits-and-reuse).

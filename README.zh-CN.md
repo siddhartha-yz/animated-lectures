@@ -2,7 +2,7 @@
 
 **[在 B 站看 MIT 概率论全 25 讲（推荐）](https://www.bilibili.com/video/BV1PVS7zwEgJ?p=2)** · [课程预告](https://www.bilibili.com/video/BV1PVS7zwEgJ) · [YouTube 播放列表](https://www.youtube.com/playlist?list=PLXd2g7wCj67I)
 
-[English](README.md) · [MIT 概率论源码](mit6041/) · [MacKay 信息论源码](mackay2012/) · [YouTube 预告](https://youtu.be/Q1uZLG6lWgg)
+[English](README.md) · [MIT 概率论源码](mit6041/) · [MacKay 信息论源码](mackay2012/) · [CS229 源码](cs229-s26/) · [YouTube 预告](https://youtu.be/Q1uZLG6lWgg)
 
 最初做这套动画，是想让自己看课时舒服一点。老师往下推的时候，我还能回头看一眼上一步。
 
@@ -44,8 +44,8 @@ node mit6041/frame.cjs L09 1881 simulation.png
 | [MIT 6.041 · 概率系统分析与应用概率](mit6041/) | 第 0 集预告和 25 讲动画源码。正片里老师的讲解、玩笑，连粉笔声都来自原课堂。 |
 | [David MacKay · 信息论、模式识别与神经网络](mackay2012/) | 16 讲动画源码、板书时间表和本地随课阅读器。可以先看[随机游走如何落成直方图](mackay2012/examples/walk.gif)，再读[制作规范](mackay2012/PRODUCTION.md)。 |
 | [Stanford CS336 · 从零构建语言模型](lectures/README.md) | 按讲查工程、底稿和审片记录，共 17 讲。另有[早期独立剪辑《能力的影子》](archive/cs336-l12/)。 |
-| Stanford CS229 · 机器学习 | 旧版[第 1 讲](lectures/cs229-l01/)和[第 2 讲](lectures/cs229-l02/)工程。 |
+| [Stanford CS229 · 机器学习 · 2026 年春季](cs229-s26/) | 17 讲动画源码。先看[神经网络的一条边对应矩阵里的哪一格](cs229-s26/examples/edge.gif)，也可以按时间[查找 167 幕](cs229-s26/SCENES.md)。旧版[第 1 讲](lectures/cs229-l01/)和[第 2 讲](lectures/cs229-l02/)工程单独保留。 |
 
 想自己做动画，可以从 [Studio 绘图引擎](studio/)和[仓库导览](docs/)开始。
 
-这是个人学习改编。谢谢 John Tsitsiklis 教授、[MIT OpenCourseWare](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/) 和 [David MacKay 教授](https://www.inference.org.uk/itprnn_lectures/) 公开课程，也谢谢 Vincent Rubinetti 授权配乐。仓库不含课堂录音和音乐文件。来源与使用范围见 [MIT 6.041](mit6041/README.md#来源与使用范围) 和 [MacKay 信息论](mackay2012/README.md#来源与使用范围)。
+这是个人学习改编。谢谢 John Tsitsiklis 教授、[MIT OpenCourseWare](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/)、[David MacKay 教授](https://www.inference.org.uk/itprnn_lectures/)、Stanford Online、Tengyu Ma 和 Chris Ré 教授公开课程，也谢谢 Vincent Rubinetti 授权配乐。仓库不含课堂录音和音乐文件。来源与使用范围见 [MIT 6.041](mit6041/README.md#来源与使用范围)、[MacKay 信息论](mackay2012/README.md#来源与使用范围) 和 [CS229](cs229-s26/README.md#来源与使用范围)。
