@@ -1,0 +1,48 @@
+{
+  "sourceFrames": [0, 263911],
+  "sections": {
+    "a": [0, 17125],
+    "b": [17125, 43225],
+    "c": [43225, 65700],
+    "d": [65700, 93536],
+    "e": [93536, 117877],
+    "f": [117877, 134534],
+    "g": [134534, 149993],
+    "h": [149993, 169777],
+    "i": [169777, 184597],
+    "j": [184597, 214010],
+    "k": [214010, 231484],
+    "l": [231484, 263911]
+  },
+  "dips": [],
+  "topics": {
+    "a": "Causal attention, masking and multiple heads",
+    "b": "KV cache, throughput and grouped queries",
+    "c": "Head-to-group mapping and attention scaling",
+    "d": "Group size, multi-query attention and GPU placement",
+    "e": "Sliding windows, layers and query-key normalization",
+    "f": "Feedforward layers, experts and active parameters",
+    "g": "Specialization by token and layer",
+    "h": "Routing, top-k weights and shared experts",
+    "i": "Balancing expert load and serving costs",
+    "j": "In-context learning with examples",
+    "k": "Zero-shot prompting and deployment",
+    "l": "Instruction tuning, conditional loss and questions"
+  },
+  "sourceCues": {
+    "a": [1, 89],
+    "b": [90, 224],
+    "c": [225, 333],
+    "d": [334, 482],
+    "e": [483, 610],
+    "f": [611, 695],
+    "g": [696, 781],
+    "h": [782, 863],
+    "i": [864, 944],
+    "j": [945, 1097],
+    "k": [1098, 1205],
+    "l": [1206, 1390]
+  },
+  "review": [[58470, "矩阵中的正负一展开为向量"], [91980, "课堂等待和纸笔声"], [161844, "专家的权重"]],
+  "captionGaps": [[92062, 92415], [92486, 93536], [161374, 161718], [165502, 166135], [215606, 216378], [239522, 239848]]
+}

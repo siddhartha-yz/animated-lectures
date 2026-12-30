@@ -1,0 +1,14 @@
+{
+  "sourceFrames": [0, 133107],
+  "sections": {"a": [0, 34922], "b": [34922, 71724], "c": [71724, 102440], "d": [102440, 133107]},
+  "dips": ["b", "d"],
+  "topics": {
+    "a": "Introduction",
+    "b": "Supervised learning",
+    "c": "Unsupervised learning",
+    "d": "Reinforcement learning"
+  },
+  "sourceCues": {"a": [1, 201], "b": [202, 417], "c": [418, 612], "d": [613, 803]},
+  "review": [[47082, "火烈鸟和连续房价"], [86328, "从词频矩阵到词向量"], [112770, "学生追问强化学习"]],
+  "captionGaps": []
+}

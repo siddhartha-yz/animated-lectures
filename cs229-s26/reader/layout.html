@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src file:; img-src file:; style-src 'unsafe-inline'; script-src 'sha256-{{HASH}}'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>CS229 · 课堂检索</title>
+<style>{{STYLE}}</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.9"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 2 4v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2v15"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="m6 4 14 8-14 8z" fill="currentColor"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4" d="M7 5v14m10-14v14"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a5 5 0 0 1 0 8m2.9-10.9a9 9 0 0 1 0 13.8"/></symbol>
+<symbol id="i-quiet" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m-6 0 6-6"/></symbol>
+<symbol id="i-full" viewBox="0 0 24 24"><path d="M3 9V4h6m6 0h6v5m0 6v5h-6m-6 0H3v-5"/></symbol>
+<symbol id="i-exit" viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6M3 15h6v6m6 0v-6h6"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="m5 5 11 7-11 7zM19 5v14"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1"/></symbol>
+<symbol id="i-locate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.8"/><path d="M12 5V2M5 12H2m17 0h3M12 19v3"/></symbol>
+<symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M9.5 9.3a2.65 2.65 0 1 1 4.35 1.9C12.2 12.5 12 12.7 12 14m0 3h.05"/></symbol>
+</svg>
+<header>
+  <div class="identity"><strong>CS229</strong><span>Spring 2026</span></div>
+  <button id="lectures" aria-label="选择讲次" aria-haspopup="dialog"><svg><use href="#i-list"/></svg><span id="ep"></span><span id="title"></span><svg><use href="#i-down"/></svg></button>
+  <div class="tools">
+    <div id="finder"><svg><use href="#i-search"/></svg><input id="q" aria-label="检索课程" type="search" autocomplete="off" spellcheck="false" placeholder="搜章节或中英文原句"><kbd>/</kbd></div>
+    <button class="square" id="help" aria-label="快捷键与说明" title="快捷键与说明"><svg><use href="#i-question"/></svg></button>
+  </div>
+</header>
+<main>
+  <section id="watch" aria-label="课堂播放器">
+    <div id="player">
+      <div id="screen">
+        <video id="film" preload="metadata" playsinline tabindex="-1" aria-label="双语动画"></video>
+        <video id="camera" preload="none" muted playsinline tabindex="-1" aria-label="同一时刻的原课画面"></video>
+        <audio id="dry" preload="none"></audio>
+        <img id="still" alt="本讲动画选帧">
+        <button id="start" aria-label="从头播放"><svg><use href="#i-play"/></svg></button>
+        <span id="notice" role="status" hidden></span>
+      </div>
+      <div id="controls">
+        <div id="bar"><input type="range" id="seek" min="0" max="1" step="1" value="0" aria-label="播放位置"><output id="jump" hidden></output></div>
+        <div id="console">
+          <button id="back" class="square" title="上一章  [" aria-label="上一章"><svg class="flip"><use href="#i-next"/></svg></button>
+          <button id="play" class="square" aria-label="播放" title="播放 / 暂停  空格"><svg><use href="#i-play"/></svg></button>
+          <button id="next" class="square" title="下一章  ]" aria-label="下一章"><svg><use href="#i-next"/></svg></button>
+          <button id="counter" title="输入时间跳转"><span id="now">00:00</span> <span id="end"></span></button>
+          <div class="spacer"></div>
+          <button id="source" class="mode" aria-pressed="false" title="对照同一时刻的原课画面  B"><span>动画</span><span>原课</span></button>
+          <button id="music" aria-pressed="true" title="切换配乐与无配乐  D"><i></i><span>配乐</span></button>
+          <select id="speed" title="播放速度" aria-label="播放速度"><option>.75×</option><option selected>1×</option><option>1.25×</option><option>1.5×</option><option>1.75×</option><option>2×</option></select>
+          <div id="loudness"><button class="square" id="mute" title="静音  M" aria-label="静音"><svg><use href="#i-sound"/></svg></button><input id="level" type="range" aria-label="音量" min="0" max="100" value="85"></div>
+          <button class="square" id="full" title="全屏  F" aria-label="全屏"><svg><use href="#i-full"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div id="below">
+      <div class="subject">
+        <div><span id="byline"></span><h1 id="topic"></h1></div>
+        <button id="pin" title="在这一秒留书签  S" aria-pressed="false"><svg><use href="#i-save"/></svg><span>书签</span></button>
+      </div>
+      <nav id="notes" aria-label="讲义印刷页"></nav>
+      <footer><a id="hardLink" target="_blank" rel="noopener">内嵌版</a><a id="softLink" target="_blank" rel="noopener">可切换字幕版</a><a id="original" target="_blank" rel="noopener">课堂录像</a><div class="spacer"></div><button id="score" title="本讲配乐与署名"></button></footer>
+    </div>
+  </section>
+  <aside>
+    <div id="tabs">
+      <button data-tab="chapters" aria-pressed="true">章节</button><button data-tab="cues" aria-pressed="false">双语原句</button><button data-tab="saved" aria-pressed="false">书签</button>
+      <div class="spacer"></div><button id="locate" class="square" title="跟随播放位置" aria-label="跟随播放位置"><svg><use href="#i-locate"/></svg></button>
+    </div>
+    <div id="results" hidden>
+      <div id="range" class="mode"><button data-scope="all" aria-pressed="true">全系列</button><button data-scope="one" aria-pressed="false">本讲</button></div>
+      <span id="count" aria-live="polite"></span><div class="spacer"></div>
+      <button id="closeSearch" class="square" aria-label="退出搜索"><svg><use href="#i-x"/></svg></button>
+    </div>
+    <div id="list" tabindex="0" aria-label="时间定位"></div>
+  </aside>
+</main>
+<dialog id="modal"><div class="dialoghead"><h2></h2><button id="dismiss" class="square" aria-label="关闭"><svg><use href="#i-x"/></svg></button></div><div id="content"></div></dialog>
+<noscript>请启用 JavaScript，或直接用本地播放器打开成片。</noscript>
+<script type="application/json" id="catalog">{{DATA}}</script>
+<script>{{PROGRAM}}</script>
+</body></html>

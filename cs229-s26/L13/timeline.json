@@ -1,0 +1,60 @@
+{
+  "sourceFrames": [0, 218510],
+  "sections": {
+    "a": [0, 24823],
+    "b": [24823, 44758],
+    "c": [44758, 62504],
+    "d": [62504, 94019],
+    "e": [94019, 109082],
+    "f": [109082, 124883],
+    "g": [124883, 139661],
+    "h": [139661, 157538],
+    "i": [157538, 174596],
+    "j": [174596, 190825],
+    "k": [190825, 218510]
+  },
+  "dips": [],
+  "topics": {
+    "a": "Embeddings and supervised pretraining",
+    "b": "Image augmentation and the role of labels",
+    "c": "Shared encoders and representation collapse",
+    "d": "Semantic similarity and random pairs",
+    "e": "Batch construction and the similarity matrix",
+    "f": "A contrastive loss for one column",
+    "g": "Pair classification and monotonicity",
+    "h": "Image–text pairs and hard negatives",
+    "i": "Computing embeddings and sampling batches",
+    "j": "Text pairs and nearest-neighbor search",
+    "k": "Retrieval-augmented generation"
+  },
+  "sourceCues": {
+    "a": [1, 141],
+    "b": [142, 264],
+    "c": [265, 373],
+    "d": [374, 559],
+    "e": [560, 633],
+    "f": [634, 709],
+    "g": [710, 783],
+    "h": [784, 880],
+    "i": [881, 983],
+    "j": [984, 1072],
+    "k": [1073, 1222]
+  },
+  "review": [[105582, "相似度矩阵与内积"], [129198, "交叉熵的负号"], [178290, "检索示例"]],
+  "captionGaps": [
+    [25087, 25442],
+    [76816, 77175],
+    [101976, 102288],
+    [111367, 111997],
+    [112272, 112636],
+    [114290, 114637],
+    [114782, 115217],
+    [115459, 116537],
+    [120770, 121085],
+    [138308, 138612],
+    [138693, 139661],
+    [173357, 173680],
+    [189734, 190582],
+    [193723, 194302]
+  ]
+}

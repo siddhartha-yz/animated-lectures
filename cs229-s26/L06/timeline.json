@@ -1,0 +1,39 @@
+{
+  "sourceFrames": [0, 282369],
+  "sections": {
+    "a": [0, 39315],
+    "b": [39315, 72278],
+    "c": [72278, 98191],
+    "d": [98191, 121397],
+    "e": [121397, 153172],
+    "f": [153172, 179049],
+    "g": [179049, 222956],
+    "h": [222956, 254905],
+    "i": [254905, 282369]
+  },
+  "dips": ["c", "d", "f", "g"],
+  "topics": {
+    "a": "Underfitting and overfitting",
+    "b": "Bias and variance",
+    "c": "Randomness of the training set",
+    "d": "Irreducible error",
+    "e": "Bias–variance decomposition",
+    "f": "Regularization",
+    "g": "Ridge regression and numerical stability",
+    "h": "Double descent and robustness",
+    "i": "Model selection"
+  },
+  "sourceCues": {
+    "a": [1, 297],
+    "b": [298, 559],
+    "c": [560, 752],
+    "d": [753, 923],
+    "e": [924, 1143],
+    "f": [1144, 1336],
+    "g": [1337, 1657],
+    "h": [1658, 1897],
+    "i": [1898, 2097]
+  },
+  "review": [[158412, "加上平方惩罚项"], [193260, "特征值和估计方差的问答"], [228840, "对过拟合的追问"]],
+  "captionGaps": [[115445, 115809], [177470, 177796], [181989, 182383]]
+}

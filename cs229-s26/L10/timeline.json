@@ -1,0 +1,45 @@
+{
+  "sourceFrames": [0, 288312],
+  "sections": {
+    "a": [0, 22301],
+    "b": [22301, 49100],
+    "c": [49100, 74964],
+    "d": [74964, 118946],
+    "e": [118946, 147424],
+    "f": [147424, 175961],
+    "g": [175961, 207251],
+    "h": [207251, 222334],
+    "i": [222334, 244612],
+    "j": [244612, 265223],
+    "k": [265223, 288312]
+  },
+  "dips": ["b", "d", "e", "f", "g", "k"],
+  "topics": {
+    "a": "Gaussian mixtures and likelihood",
+    "b": "Geometry of lower bounds",
+    "c": "Jensen's inequality and tightness",
+    "d": "Posterior probabilities and EM updates",
+    "e": "Gaussian mixture E-step",
+    "f": "Maximizing the expected complete-data log likelihood",
+    "g": "Principal components and normalization",
+    "h": "Projection coordinates",
+    "i": "Residuals and variance",
+    "j": "Eigenvectors and eigenspaces",
+    "k": "PCA in practice"
+  },
+  "sourceCues": {
+    "a": [1, 170],
+    "b": [171, 372],
+    "c": [373, 567],
+    "d": [568, 891],
+    "e": [892, 1104],
+    "f": [1105, 1335],
+    "g": [1336, 1579],
+    "h": [1580, 1687],
+    "i": [1688, 1850],
+    "j": [1851, 1984],
+    "k": [1985, 2159]
+  },
+  "review": [[109716, "学生讨论两个概率"], [220014, "三维投影与垂足"], [231006, "停笔和续写"]],
+  "captionGaps": [[9984, 10293], [123719, 124166], [168378, 168691]]
+}

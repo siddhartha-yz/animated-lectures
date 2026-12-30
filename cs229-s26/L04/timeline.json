@@ -1,0 +1,36 @@
+{
+  "sourceFrames": [0, 267114],
+  "sections": {
+    "a": [0, 25781],
+    "b": [25781, 64562],
+    "c": [64562, 93197],
+    "d": [93197, 133949],
+    "e": [133949, 176012],
+    "f": [176012, 209199],
+    "g": [209199, 244712],
+    "h": [244712, 267114]
+  },
+  "dips": ["b", "c", "e", "f", "g", "h"],
+  "topics": {
+    "a": "Exponential families",
+    "b": "Bernoulli and Gaussian distributions",
+    "c": "Moments and model assumptions",
+    "d": "Generalized linear models",
+    "e": "Multiclass classification",
+    "f": "Sampling and the softmax model",
+    "g": "Binary case and the gradient",
+    "h": "Softmax and structured outputs"
+  },
+  "sourceCues": {
+    "a": [1, 192],
+    "b": [193, 475],
+    "c": [476, 708],
+    "d": [709, 1007],
+    "e": [1008, 1330],
+    "f": [1331, 1595],
+    "g": [1596, 1863],
+    "h": [1864, 2047]
+  },
+  "review": [[131106, "板书连乘"], [231480, "等待回答"], [244200, "交叉熵的变量纠正"]],
+  "captionGaps": [[160461, 160808], [231167, 231711]]
+}

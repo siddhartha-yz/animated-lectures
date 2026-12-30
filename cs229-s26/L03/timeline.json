@@ -1,0 +1,33 @@
+{
+  "sourceFrames": [0, 224019],
+  "sections": {
+    "a": [0, 18906],
+    "b": [18906, 49484],
+    "c": [49484, 86974],
+    "d": [86974, 124484],
+    "e": [124484, 160957],
+    "f": [160957, 178857],
+    "g": [178857, 224019]
+  },
+  "dips": ["b", "c", "d", "e", "f", "g"],
+  "topics": {
+    "a": "Linear regression",
+    "b": "Noise and statistical models",
+    "c": "The normal distribution",
+    "d": "Likelihood",
+    "e": "Binary classification",
+    "f": "Logistic regression",
+    "g": "Newton's method"
+  },
+  "sourceCues": {
+    "a": [1, 143],
+    "b": [144, 393],
+    "c": [394, 702],
+    "d": [703, 985],
+    "e": [986, 1271],
+    "f": [1272, 1413],
+    "g": [1414, 1740]
+  },
+  "review": [[60756, "从均值向两侧量标准差"], [194208, "切点的函数值和负号"], [197460, "同学回答最小二乘"]],
+  "captionGaps": [[116770, 117095], [143497, 143806]]
+}

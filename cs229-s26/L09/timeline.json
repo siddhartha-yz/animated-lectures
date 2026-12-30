@@ -1,0 +1,42 @@
+{
+  "sourceFrames": [0, 275388],
+  "sections": {
+    "a": [0, 23222],
+    "b": [23222, 50936],
+    "c": [50936, 86153],
+    "d": [86153, 107242],
+    "e": [107242, 130475],
+    "f": [130475, 164636],
+    "g": [164636, 183083],
+    "h": [183083, 213846],
+    "i": [213846, 250585],
+    "j": [250585, 275388]
+  },
+  "dips": ["d", "e", "g", "i"],
+  "topics": {
+    "a": "Unsupervised learning",
+    "b": "K-means assignments and updates",
+    "c": "Termination, initialization and distances",
+    "d": "Choosing k and modeling assumptions",
+    "e": "Gaussian mixtures and source separation",
+    "f": "One-dimensional mixtures and the generative model",
+    "g": "Latent variables and the two steps",
+    "h": "Responsibilities and parameter updates",
+    "i": "Convexity and Jensen’s inequality",
+    "j": "Maximum likelihood and the EM bound"
+  },
+  "sourceCues": {
+    "a": [1, 172],
+    "b": [173, 374],
+    "c": [375, 654],
+    "d": [655, 822],
+    "e": [823, 1005],
+    "f": [1006, 1248],
+    "g": [1249, 1405],
+    "h": [1406, 1626],
+    "i": [1627, 1873],
+    "j": [1874, 2039]
+  },
+  "review": [[64350, "局部最优"], [144378, "不同簇的方差"], [246630, "后排回答与教授复述"]],
+  "captionGaps": [[51335, 51723], [202510, 202823]]
+}

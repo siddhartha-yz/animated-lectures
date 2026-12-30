@@ -1,0 +1,36 @@
+{
+  "sourceFrames": [0, 281392],
+  "sections": {
+    "a": [0, 39196],
+    "b": [39196, 76144],
+    "c": [76144, 117381],
+    "d": [117381, 152245],
+    "e": [152245, 188321],
+    "f": [188321, 231069],
+    "g": [231069, 257197],
+    "h": [257197, 281392]
+  },
+  "dips": ["b", "d", "e", "f", "g"],
+  "topics": {
+    "a": "Supervised learning",
+    "b": "Ames housing and linear models",
+    "c": "Training and loss",
+    "d": "Gradient descent",
+    "e": "Stochastic gradient descent",
+    "f": "Batch size and learning rate",
+    "g": "Loss surfaces",
+    "h": "Least squares"
+  },
+  "sourceCues": {
+    "a": [1, 301],
+    "b": [302, 593],
+    "c": [594, 938],
+    "d": [939, 1234],
+    "e": [1235, 1533],
+    "f": [1534, 1879],
+    "g": [1880, 2102],
+    "h": [2103, 2281]
+  },
+  "review": [[5016, "课件列名从中央移到左栏"], [42900, "线性假设"], [267768, "正规方程中的 θ"]],
+  "captionGaps": [[202701, 203058]]
+}

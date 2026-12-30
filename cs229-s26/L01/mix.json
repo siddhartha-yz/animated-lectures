@@ -1,0 +1,35 @@
+{
+  "sampleRate": 48000,
+  "samples": 106485600,
+  "sharedGainDb": -7.1,
+  "levels": [
+    {"lufs": -22.0, "range": 2.5, "dbtp": -12.0},
+    {"lufs": -22.0, "range": 2.5, "dbtp": -11.9}
+  ],
+  "dynamicsSha256": "8e9f63ee80c18f34d4ad22053c2f8c08a5ea7e9064f05efc4bce85b8ab73e15e",
+  "mixWavSha256": "4505b264cade5fba0c080e6b295c27daa8104e6c6bee75ca96cb5f57e2d11f49",
+  "aacSha256": [
+    "f4a189e05645849983f44ad67e33613ac0fb915db0b0ee9b2d4cc5706dd5e323",
+    "29b709440723bd3be34172247222f4808ff1aded8531396895aa5f73ad43fdb1"
+  ],
+  "gaps": [],
+  "room": [
+    [22, 24.7, 6],
+    [217, 220, 4],
+    [1186, 1195, 8],
+    [1388, 1400, 7],
+    [1742, 1769, 5],
+    [1872, 1876, 6],
+    [1886, 1895.5, 10],
+    [1904.9, 1913, 8]
+  ],
+  "cues": [
+    {"start": 0, "end": 242, "song": "Quantum Blue", "offset": 0, "up": 6, "down": 16, "target": 21, "measured": 21.39},
+    {"start": 308, "end": 582, "song": "The Wallis Ballade", "offset": 0, "up": 11, "down": 18, "target": 21.5, "measured": 21.67},
+    {"start": 604, "end": 889, "song": "Machinery", "offset": 8, "up": 12, "down": 16, "target": 21.5, "measured": 21.92},
+    {"start": 904, "end": 1214, "song": "Clarity", "offset": 0, "up": 10, "down": 17, "target": 21.5, "measured": 21.73},
+    {"start": 1230, "end": 1551, "song": "Centroid", "offset": 0, "up": 10, "down": 16, "target": 21.5, "measured": 21.78},
+    {"start": 1707, "end": 2071, "song": "Fragments", "offset": 3, "up": 10, "down": 17, "target": 21.5, "measured": 21.83},
+    {"start": 2109, "end": 2218.44, "song": "Ongoing", "offset": 9, "up": 10, "down": 10, "target": 21.5, "measured": 21.6}
+  ]
+}
